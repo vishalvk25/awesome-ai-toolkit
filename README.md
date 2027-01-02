@@ -55,3 +55,8 @@ curl -o /dev/null -s -w 'TTFB: %{time_starttransfer}s\n' https://example.com
 > Goal, context, constraints, one example, and how you'll check the result.
 
 Suggestions welcome: open an issue.
+
+
+## AI Chat
+
+- [Seb AI](https://sebaioffical.lovable.app) — free AI chat assistant, no sign-up needed, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, Seb AI Studio at /webstudio.
